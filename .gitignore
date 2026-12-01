@@ -253,3 +253,5 @@ Thumbs.db
 
 # Logs
 *.log
+
+scripts/test*.py
